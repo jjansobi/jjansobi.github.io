@@ -21,7 +21,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .app{max-width:1080px;padding:0 40px}.hd{margin:0 -40px;padding:0 40px}
 .app .tiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.tile{min-height:190px}
 .grp:not(.empty):not(.sec){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:8px;align-items:start}
-.grp>h4{grid-column:1/-1}
+.grp>h4{grid-column:1/-1}.grp>.it:nth-of-type(2){border-top:0}
 #cl:has(.sec){max-width:760px;margin:0 auto}footer{columns:2;column-gap:40px}footer h5{column-span:all}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -88,7 +88,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .ad b{font-weight:700}
 .grp{background:var(--card);border-radius:22px;padding:8px 0;margin-bottom:12px}
 .grp h4{margin:0;padding:14px 20px 6px;font-size:15px;font-weight:700}
-.it{border-top:1px solid var(--line)}
+.it{border-top:1px solid var(--line)}.grp>.it:first-of-type{border-top:0}
 .grp h4+.it,.grp>.it:first-child{border-top:0}
 .it>button{width:100%;display:flex;align-items:center;gap:14px;padding:14px 20px;text-align:left;min-height:72px}
 .it>button:active{background:var(--press)}
@@ -390,7 +390,7 @@ function evSum(){const l=CARD_EVENTS.filter(x=>x.m===selM);if(!l.length)return m
 function noticeList(){const l=NOTICES.filter(n=>!n.e||days(n.e)>=-3);if(!l.length)return '';
  return `<div class="ntc"><div class="ntc-h">📌 공지</div>${l.map(n=>{const ok=linkOk(n.l),end=n.e&&days(n.e)<0;const d=!n.e?'상시':end?'종료':days(n.e)===0?'오늘 마감':'D-'+days(n.e);
  const cps=n.cp?`<div class="cps">${n.cp.map(c=>`<div class="cp"><b>${esc(c.v)}</b><small>${esc(c.c)}</small></div>`).join('')}</div>`:'';
- return `<div class="ntc-b"><div class="ntc-i"><span class="ntc-tag">${esc(n.tag)}</span><span class="tx"><b>${esc(n.t)}${n.ad?' <em class="adt">광고</em>':''}</b><small>${esc(n.s)} · <span class="${end?'':'soon'}">${esc(d)}${n.e?' ('+esc(md(n.e))+'까지)':''}</span></small></span></div>${cps}${end?'<p class="lk">이번 쿠폰은 종료됐어요. 이벤트 페이지는 계속 들어가 볼 수 있어요</p>':''}${ok?`<a class="cta" href="${esc(n.l)}" rel="noopener${n.ad?' sponsored':''}">${end?'이벤트 페이지 보기':'쿠폰 받으러 가기'} ›</a>${n.app?'<p class="lk">앱 전용 쿠폰이라 휴대폰에서 받아야 해요</p>':''}`:''}</div>`}).join('')}</div>`}
+ return `<div class="ntc-b"><div class="ntc-i"><span class="ntc-tag">${esc(n.tag)}</span><span class="tx"><b>${esc(n.t)}${n.ad?' <em class="adt">광고</em>':''}</b><small>${esc(n.s)} · <span class="${end?'':'soon'}">${esc(d)}${n.e?' ('+esc(md(n.e))+'까지)':''}</span></small></span></div>${cps}${end?'<p class="lk">이번 쿠폰은 종료됐어요. 이벤트 페이지는 계속 들어가 볼 수 있어요</p>':''}${ok?`<a class="cta" href="${esc(n.l)}" rel="noopener${n.ad?' sponsored':''}">${end?'이벤트 페이지 보기':'쿠폰 받으러 가기'} ›</a>${n.app?'<p class="lk">N+스토어 앱 전용 쿠폰이에요 · N+스토어 상품에만 사용 가능</p>':''}`:''}</div>`}).join('')}</div>`}
 function secWrap(title,sum,body,key){return `<div class="grp sec" data-k="${esc(key)}"><button class="sec-h" aria-expanded="false"><span class="tx"><b>${esc(title)}</b><small>${esc(sum)}</small></span>${chev}</button><div class="sec-b">${body}</div></div>`}
 
 $('#tiles').insertAdjacentHTML('afterend','<div id="adhome"></div>');$('#tiles').innerHTML=CATS.map(c=>{const its=ITEMS.filter(i=>i.c===c.id&&isOpen(i)).concat(c.id==='cards'?CARD_EVENTS.filter(x=>x.m===MONTHS[0]):[]),nw=its.filter(i=>i.a&&isNew(i)).length;
