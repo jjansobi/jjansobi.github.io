@@ -17,6 +17,14 @@ a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
 .app{max-width:520px;margin:0 auto;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;padding:0 20px}
 :focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:12px}
+@media (min-width:960px){
+.app{max-width:1080px;padding:0 40px}.hd{margin:0 -40px;padding:0 40px}
+.app .tiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.tile{min-height:190px}
+.grp:not(.empty){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:8px;align-items:start}
+.grp>h4{grid-column:1/-1}
+.sec #evl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+footer{columns:2;column-gap:40px}footer h5{column-span:all}
+}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
