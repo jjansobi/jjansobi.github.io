@@ -20,10 +20,9 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 @media (min-width:960px){
 .app{max-width:1080px;padding:0 40px}.hd{margin:0 -40px;padding:0 40px}
 .app .tiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.tile{min-height:190px}
-.grp:not(.empty){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:8px;align-items:start}
+.grp:not(.empty):not(.sec){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:8px;align-items:start}
 .grp>h4{grid-column:1/-1}
-.sec #evl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
-footer{columns:2;column-gap:40px}footer h5{column-span:all}
+#cl:has(.sec){max-width:760px;margin:0 auto}footer{columns:2;column-gap:40px}footer h5{column-span:all}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -244,7 +243,7 @@ footer{padding:20px 0 32px;font-size:12px;color:var(--mute);line-height:1.65;bor
 footer h5{margin:0 0 6px;font-size:13px;color:var(--sub)}
 footer p{margin:0 0 10px}
 footer .key{color:var(--sub);font-weight:600}
-.adslot{margin:12px 0;padding:8px 0;text-align:center}.adslot small{display:block;font-size:11px;color:var(--mute);margin-bottom:4px}
+.sec-h .chev{margin-left:auto}.adslot{margin:12px 0;padding:8px 0;text-align:center}.adslot small{display:block;font-size:11px;color:var(--mute);margin-bottom:4px}
 </style>
 <footer>
   <h5>제휴 및 광고 안내</h5>
