@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f2f4f6">
+<title>짠소비 · 기분 좋게 아끼는 혜택 모음</title>
+<meta name="claude:search" content="특가 상품, 예적금 특판, 카드 발급 혜택과 카드 정보, 청년·정부 정책을 2×2 타일로 보여주는 모바일 혜택 모음 사이트 목업입니다. 특가 상품은 작은 사진과 현재가·직전가를 보여주고, 누르면 지난 가격 변동 그래프와 제휴 구매 링크가 펼쳐집니다. 밝은 회색 바탕과 흰 카드의 깔끔한 핀테크 앱 스타일이며, 하단에 제휴 마케팅 대가성 고지 문구가 있습니다.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f2f4f6,#101013);--card:light-dark(#fff,#1d1d22);--ink:light-dark(#191f28,#f2f4f6);--sub:light-dark(#4e5968,#b0b8c1);--mute:light-dark(#8b95a1,#7e8792);--line:light-dark(#e5e8eb,#2c2c33);--blue:#3182f6;--blue2:light-dark(#e8f3ff,#1b2a40);--red:#f04452;--red2:light-dark(#ffeeee,#3a1d20);--press:light-dark(#f2f4f6,#26262c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Pretendard,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;-webkit-font-smoothing:antialiased;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.app{max-width:520px;margin:0 auto;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;padding:0 20px}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="app">
+
+<style>
+.hd{display:flex;align-items:center;justify-content:space-between;height:56px;position:sticky;top:0;background:var(--bg);z-index:9;margin:0 -20px;padding:0 20px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:700;font-size:18px;letter-spacing:-.02em}
+.logo .mk{width:24px;height:36px;flex:none;margin-right:-2px}
+.logo i{width:26px;height:26px;border-radius:8px;background:var(--blue);display:grid;place-items:center}
+.logo i::after{content:"";width:10px;height:10px;border-radius:50%;border:2.5px solid #fff}
+.ig{height:36px;padding:0 14px;border-radius:10px;background:var(--blue2);color:var(--blue);font-size:14px;font-weight:600;display:inline-flex;align-items:center}
+.back{width:44px;height:44px;margin-left:-10px;border-radius:12px;display:grid;place-items:center}
+.back svg{width:24px;height:24px}
+.back:active{background:var(--press)}
+.hd h2{position:absolute;left:50%;transform:translateX(-50%);margin:0;font-size:17px;font-weight:700;white-space:nowrap}
+</style>
+<header class="hd" id="hd">
+  <a class="logo" href="#"><svg class="mk" viewBox="-130 -230 260 400" aria-hidden="true"><g transform="rotate(-18)"><rect x="-95" y="-120" width="190" height="270" rx="56" fill="#fff" stroke="#191F28" stroke-width="14"/><rect x="-108" y="-190" width="216" height="92" rx="30" fill="#FFC933" stroke="#191F28" stroke-width="14"/><circle cx="-42" cy="-144" r="13" fill="#191F28"/><circle cx="0" cy="-158" r="13" fill="#191F28"/><circle cx="42" cy="-144" r="13" fill="#191F28"/><circle cx="-34" cy="10" r="16" fill="#191F28"/><circle cx="34" cy="10" r="16" fill="#191F28"/><ellipse cx="-62" cy="42" rx="18" ry="11" fill="#FFB3B3"/><ellipse cx="62" cy="42" rx="18" ry="11" fill="#FFB3B3"/><path d="M-28 52 q28 26 56 0" stroke="#191F28" stroke-width="12" fill="none" stroke-linecap="round"/></g></svg>짠소비</a>
+  <a class="ig" href="https://www.instagram.com/jjan.sobi/" rel="noopener">인스타 팔로우</a>
+</header>
+
+<style>
+#home{flex:1;padding:12px 0 8px}
+#home h1{font-size:26px;line-height:1.35;font-weight:700;letter-spacing:-.03em;margin:8px 0 6px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 24px}
+.meta b{color:var(--blue);font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tile{background:var(--card);border-radius:22px;padding:20px 18px 18px;display:flex;flex-direction:column;gap:14px;min-height:164px;transition:transform .12s,background .12s}
+.tile:active{transform:scale(.97);background:var(--press)}
+.ic{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;flex:none}
+.ic svg{width:26px;height:26px}
+.tile h3{margin:auto 0 0;font-size:17px;font-weight:700;letter-spacing:-.02em;line-height:1.3}
+.tile p{margin:2px 0 0;font-size:13px;color:var(--mute)}
+.tile .n{font-size:13px;font-weight:600;color:var(--blue)}
+.disc{background:var(--card);border-radius:18px;padding:16px 18px;margin-top:12px;font-size:13px;color:var(--sub);line-height:1.6}.disc b{display:block;font-size:14px;color:var(--ink);margin-bottom:6px}.disc ul{margin:0;padding-left:18px;display:grid;gap:4px}.disc em{font-style:normal;font-weight:700;color:var(--ink)}
+.notice{background:var(--card);border-radius:18px;padding:16px 18px;margin-top:12px;display:flex;gap:12px;align-items:flex-start;font-size:14px;color:var(--sub)}
+.notice b{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
+.sample{font-size:12px;color:var(--mute);text-align:center;margin:18px 0 0}
+</style>
+<main id="home">
+  <h1>짜게 아끼고,<br>기분 좋게 쓰자</h1>
+  <p class="meta"><b id="upd"></b> 업데이트</p>
+  <div class="tiles" id="tiles"></div>
+  <a class="notice" href="https://www.instagram.com/jjan.sobi/" rel="noopener"><span class="ic" style="width:40px;height:40px;border-radius:12px;background:var(--blue2);color:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10 21h4"/></svg></span><span><b>새 혜택 알림 받기</b>매주 업데이트 소식을 인스타그램에서 먼저 알려드려요</span></a>
+  <div class="disc"><b>꼭 읽어 주세요</b><ul>
+<li>짠소비의 모든 특가·쿠폰·예적금·카드·정책 정보는 <em>정보 전달을 목적으로</em> 정리한 것이며, 특정 상품의 구매·가입·신청을 권유하지 않습니다.</li>
+<li>혜택은 판매처·금융회사·기관 사정에 따라 <em>예고 없이 변경되거나 조기 종료</em>될 수 있으며, 표시된 내용은 게시 시점 기준입니다.</li>
+<li>구매·가입·신청 전 반드시 공식 페이지에서 최신 조건을 확인해 주세요. 이용 여부에 대한 최종 판단과 그에 따른 결과는 이용자 본인에게 있습니다.</li>
+<li>짠소비는 상품을 직접 판매하거나 금융상품을 중개하지 않으며, 거래에 관한 사항은 각 판매처·금융회사의 책임과 정책에 따릅니다.</li>
+<li>일부 링크는 제휴 링크로, 구매 시 짠소비가 수수료를 받을 수 있습니다.</li></ul></div>
+</main>
+
+<style>
+#cat{flex:1;padding:4px 0 8px}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -20px;padding:4px 20px 16px}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;height:40px;padding:0 16px;border-radius:999px;background:var(--card);font-size:14px;font-weight:600;color:var(--sub);display:inline-flex;align-items:center}
+.chips a[aria-current=true]{background:var(--ink);color:var(--card)}
+.ad{background:var(--red2);color:var(--red);border-radius:14px;padding:12px 14px;font-size:13px;line-height:1.5;margin-bottom:12px;font-weight:500}
+.ad b{font-weight:700}
+.grp{background:var(--card);border-radius:22px;padding:8px 0;margin-bottom:12px}
+.grp h4{margin:0;padding:14px 20px 6px;font-size:15px;font-weight:700}
+.it{border-top:1px solid var(--line)}
+.grp h4+.it,.grp>.it:first-child{border-top:0}
+.it>button{width:100%;display:flex;align-items:center;gap:14px;padding:14px 20px;text-align:left;min-height:72px}
+.it>button:active{background:var(--press)}
+.th{flex:none;width:60px;height:60px;border-radius:14px;overflow:hidden;background:var(--bg);display:grid;place-items:center}
+.th img,.th svg{width:100%;height:100%;object-fit:cover;display:block}
+.it .tx{flex:1}
+.it .t{font-size:16px;font-weight:600;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.it .s{font-size:13px;color:var(--mute);display:flex;gap:6px;align-items:center;margin-top:2px;flex-wrap:wrap}
+.nw{font-size:11px;font-weight:700;color:var(--blue);background:var(--blue2);padding:1px 6px;border-radius:5px}
+.gr{font-size:11px;font-weight:700;padding:1px 6px;border-radius:5px;background:#e3f7f0;color:#0f8a68}.gr-x{background:var(--bg);color:var(--mute)}
+.soon{color:var(--red);font-weight:600}
+.v{text-align:right;flex:none}
+.v b{display:block;font-size:17px;font-weight:700;color:var(--blue);letter-spacing:-.02em}
+.v small{font-size:12px;color:var(--mute)}
+.v s{font-size:12px;color:var(--mute)}
+.v .dn{display:block;font-size:12px;font-weight:700;color:var(--red)}
+.chev{flex:none;display:block;width:18px;height:18px;color:var(--mute);transition:transform .2s;transform-origin:50% 50%;transform-box:fill-box;overflow:visible}
+.it[open] .chev{transform:rotate(180deg)}
+.dt{display:none;padding:0 20px 18px}
+.it[open] .dt{display:block}
+.dt ul{margin:0 0 14px;padding:14px 16px;list-style:none;background:var(--bg);border-radius:14px;font-size:14px;color:var(--sub);display:grid;gap:6px}
+.dt li{display:flex;gap:8px}
+.dt li::before{content:"";flex:none;width:4px;height:4px;border-radius:50%;background:var(--mute);margin-top:9px}
+.cta{display:flex;align-items:center;justify-content:center;gap:8px;height:52px;border-radius:16px;background:var(--blue);color:#fff;font-weight:600;font-size:16px}
+.cta:active{filter:brightness(.92)}
+.cta em{font-style:normal;font-size:11px;font-weight:700;background:#ffffff33;padding:2px 6px;border-radius:5px}
+.closed{opacity:.45}
+.tax{background:#e3f7f0;border-radius:18px;padding:16px 18px;margin-bottom:12px;font-size:14px;color:var(--ink)}
+.tax b{display:block;font-size:15px;margin-bottom:6px}.tax p{margin:0 0 8px;line-height:1.55}.tax em{font-style:normal;font-weight:700;color:#0f8a68}
+.tax ul{margin:0 0 6px;padding-left:18px;display:grid;gap:3px;color:var(--sub);font-size:13px}.tax small{color:var(--mute);font-size:12px}
+:root[data-theme=dark] .tax{background:#163329}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .tax{background:#163329}}
+
+.tg.yr{background:var(--blue2);color:var(--blue)}
+.yr-box{background:var(--bg);border-radius:14px;padding:14px 14px 10px;margin-bottom:12px}
+.yr-h{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:10px}.yr-h b{font-size:14px}.yr-h small{font-size:12px;color:var(--blue);font-weight:600}
+.ybars{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;height:90px;align-items:end}
+.yb{background:none;border:0;padding:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;height:100%;justify-content:flex-end;gap:4px}.yb i{display:block;width:100%;max-width:18px;background:#C9D6EA;border-radius:4px 4px 2px 2px}
+.yb.on i{background:var(--blue)}.yb span{font-size:10px;color:var(--mute)}.yb.on span{color:var(--blue);font-weight:700}
+.yb.sel i{outline:2px solid var(--ink);outline-offset:1px}.yb.sel span{color:var(--ink);font-weight:700}
+.yv{font-size:15px;font-weight:700;color:var(--ink);margin:-4px 0 8px;min-height:22px}
+.yr-f{margin:8px 0 0;font-size:12px;color:var(--sub)}
+
+.ntc{background:var(--card);border-radius:22px;padding:6px 0;margin-bottom:12px}
+.ntc-h{padding:12px 20px 4px;font-size:15px;font-weight:700}.ntc-h small{font-size:11px;color:var(--mute);font-weight:500}
+.ntc-i{display:flex;align-items:center;gap:12px;padding:12px 20px;min-height:64px;border-top:1px solid var(--line)}
+.ntc-h+.ntc-i{border-top:0}.ntc-i:active{background:var(--press)}
+.ntc-tag{flex:none;font-size:12px;font-weight:700;color:var(--blue);background:var(--blue2);padding:4px 8px;border-radius:8px}
+.ntc-i b{display:block;font-size:15px;line-height:1.35}.ntc-i small{font-size:12px;color:var(--mute)}
+.adt{font-style:normal;font-size:10px;font-weight:700;color:var(--red);background:var(--red2);padding:1px 5px;border-radius:4px;vertical-align:2px}
+.ntc-b{padding:0 20px 16px;border-top:1px solid var(--line)}.ntc-h+.ntc-b{border-top:0}
+.ntc-b .cps{opacity:1}
+.ntc-b .ntc-i{padding:12px 0;border:0}
+.cps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 12px}
+.cp{background:var(--blue2);border-radius:14px;padding:12px 10px;text-align:center;border:1.5px dashed var(--blue)}
+.cp b{display:block;font-size:22px;font-weight:800;color:var(--blue);letter-spacing:-.02em}.cp small{font-size:11px;color:var(--sub);line-height:1.35;display:block;margin-top:2px}
+.go2{flex:none;font-size:13px;font-weight:600;color:var(--blue)}
+
+.hl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 20px 12px}
+.hl div{background:var(--blue2);border-radius:14px;padding:12px 14px}
+.hl small{display:block;font-size:12px;color:var(--sub)}
+.hl b{display:block;font-size:16px;margin-top:2px}
+.hl span{font-size:14px;font-weight:700;color:var(--blue)}
+.srt{display:flex;gap:6px;margin:6px 20px 4px}
+.srt button{height:36px;padding:0 12px;border-radius:999px;font-size:13px;font-weight:600;color:var(--mute);border:1px solid var(--line)}
+.srt button[aria-pressed=true]{color:var(--blue);border-color:var(--blue);background:var(--blue2)}
+.lbl{padding:14px 20px 4px;font-size:13px;font-weight:700;color:var(--mute)}
+.tgs{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.tg{font-size:11px;font-weight:600;padding:2px 7px;border-radius:6px;background:var(--bg);color:var(--sub)}
+.tg.k-cash{background:#e3f7f0;color:#0f8a68}.tg.k-bill{background:#fff4e0;color:#b86e00}.tg.k-pt{background:#f1ecff;color:#7048e8}
+.cn{font-size:12px;font-weight:500;color:var(--mute)}
+.tg.hot{background:var(--red2);color:var(--red)}
+.gain b{display:block;font-size:20px}
+.eff{display:flex;align-items:center;gap:10px;padding:0 20px 14px 76px;margin-top:-6px;font-size:12px;color:var(--mute)}
+.eff .bar{flex:1;height:6px;border-radius:3px;background:var(--bg);overflow:hidden}
+.eff .bar i{display:block;height:100%;background:var(--blue);border-radius:3px}
+.eff b{color:var(--ink)}
+.kv{margin:0 0 12px;display:grid;gap:0;background:var(--bg);border-radius:14px;padding:4px 14px}
+.kv div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:14px}
+.kv div:first-child{border-top:0}
+.kv dt{color:var(--mute);flex:none}.kv dd{margin:0;text-align:right;font-weight:600}
+.kv small{font-weight:500;color:var(--mute)}.kv .up{color:var(--red)}.kv .down{color:var(--blue)}
+.nt{margin:0 0 12px;padding:0 0 0 18px;font-size:13px;color:var(--sub);display:grid;gap:4px}
+.cta2{display:flex;align-items:center;justify-content:center;height:46px;border-radius:14px;background:var(--blue2);color:var(--blue);font-weight:600;font-size:15px;margin-bottom:8px}
+.lk{margin:0 0 8px;font-size:12px;color:var(--mute);text-align:center}
+.how{margin:0 0 10px;padding:12px 14px;border-radius:14px;background:var(--blue2);font-size:14px;color:var(--ink)}
+.how b{display:block;font-size:12px;color:var(--blue);margin-bottom:2px}
+.src{margin:8px 20px 6px;font-size:12px;color:var(--mute);line-height:1.5}
+
+.sec{padding:0;overflow:hidden}
+.sec-h{width:100%;display:flex;align-items:center;gap:14px;padding:18px 20px;min-height:72px;text-align:left}
+.sec-h:active{background:var(--press)}
+.sec-h b{display:block;font-size:17px;font-weight:700}
+.sec-h small{display:block;font-size:13px;color:var(--mute);margin-top:2px}
+.sec-b{display:none;border-top:1px solid var(--line);padding:12px 0 8px}
+.sec[open]>.sec-b{display:block}
+.sec[open]>.sec-h .chev{transform:rotate(180deg)}
+.sec-b>.it:first-child{border-top:0}
+.ev-sub{margin:0;padding:0 20px 10px;font-size:13px;color:var(--mute)}
+.mon{display:flex;gap:4px;background:var(--bg);padding:4px;border-radius:14px;margin:0 20px 6px;overflow-x:auto;scrollbar-width:none}
+.mon button{flex:1 0 auto;height:40px;padding:0 12px;border-radius:10px;font-size:14px;font-weight:600;color:var(--mute)}
+.mon button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px #0000001a}
+.ev{border-top:1px solid var(--line)}
+#evl .ev:first-child{border-top:0}
+.ev-h{display:flex;align-items:center;gap:12px;width:100%;padding:14px 20px;min-height:72px;text-align:left}
+.ev-h:active{background:var(--press)}
+.ev-b{display:none;padding:0 20px 16px}
+.ev[open] .ev-b{display:block}
+.ev[open] .chev{transform:rotate(180deg)}
+.ev-b .ev-g{margin-top:0}
+.co{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font-weight:700;color:#fff;flex:none;font-size:17px}
+.ev-n{flex:1}.ev-n b{display:block;font-size:16px;line-height:1.35}.ev-n>span{font-size:13px;color:var(--mute)}
+.rk{font-size:11px;color:#fff;background:var(--blue);padding:1px 6px;border-radius:5px;vertical-align:2px}
+.gain{text-align:right;flex:none}.gain small{display:block;font-size:12px;color:var(--mute)}.gain b{font-size:19px;color:var(--blue);letter-spacing:-.02em}
+.ev-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:12px 0 10px}
+.ev-g div{background:var(--bg);border-radius:10px;padding:8px 10px;font-size:12px;color:var(--mute)}
+.ev-g b{display:block;font-size:14px;color:var(--ink)}
+.ev-g i{font-style:normal;font-size:11px;font-weight:700}.ev-g .up{color:var(--red)}.ev-g .down{color:var(--blue)}
+.best{color:var(--red);font-weight:700;font-size:11px;background:var(--red2);padding:1px 6px;border-radius:5px}
+.ev-f{display:flex;align-items:center;gap:12px}
+.ev-f p{margin:0;font-size:13px;color:var(--sub);flex:1}
+.apply{flex:none;height:44px;padding:0 18px;border-radius:12px;background:var(--blue);color:#fff;font-weight:600;font-size:14px;display:inline-flex;align-items:center;gap:6px}
+.apply:active{filter:brightness(.92)}
+.apply em{font-style:normal;font-size:11px;background:#ffffff33;padding:2px 6px;border-radius:5px}
+.empty{padding:40px 20px;text-align:center;color:var(--mute)}
+.ph{background:var(--bg);border-radius:14px;padding:14px 14px 10px;margin-bottom:12px}
+.ph-top{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;font-weight:700;margin-bottom:4px}
+.ph-top span{font-size:12px;font-weight:500;color:var(--mute)}
+.ph svg{width:100%;height:150px;display:block;overflow:visible}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:8px}
+.stats div{background:var(--card);border-radius:10px;padding:8px 10px;font-size:12px;color:var(--mute)}
+.stats b{display:block;font-size:15px;color:var(--ink);font-weight:700}
+.stats .lo b{color:var(--red)}
+.rg{margin:14px 0 4px}.rg-bar{position:relative;height:10px;border-radius:5px;background:linear-gradient(90deg,#f04452,#ffb3b9 30%,var(--line))}
+.rg-bar i{position:absolute;top:50%;width:16px;height:16px;border-radius:50%;transform:translate(-50%,-50%);border:3px solid var(--card)}
+.rg-now,.d.now{background:#f04452}.rg-avg,.d.avg{background:#3182f6}.rg-org,.d.org{background:var(--mute)}
+.rg-lg{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px;font-size:12px;color:var(--sub)}.rg-lg span{display:flex;align-items:center;gap:5px}.d{width:8px;height:8px;border-radius:50%;display:inline-block}
+.refp{margin:10px 0 0;font-size:13px;color:var(--sub);line-height:1.6}.refp small{color:var(--mute);font-size:12px}
+.hist{margin:10px 0 0;font-size:13px;color:var(--sub)}
+.hist summary{cursor:pointer;min-height:36px;display:flex;align-items:center;color:var(--mute)}
+.hist table{width:100%;border-collapse:collapse}
+.hist td{padding:6px 0;border-top:1px solid var(--line)}
+.hist td:last-child{text-align:right;font-weight:600;color:var(--ink)}
+</style>
+<section id="cat" hidden>
+  <nav class="chips" id="chips" aria-label="카테고리"></nav>
+  <div id="cl"></div>
+</section>
+
+<style>
+footer{padding:20px 0 32px;font-size:12px;color:var(--mute);line-height:1.65;border-top:1px solid var(--line);margin-top:16px}
+footer h5{margin:0 0 6px;font-size:13px;color:var(--sub)}
+footer p{margin:0 0 10px}
+footer .key{color:var(--sub);font-weight:600}
+.adslot{margin:12px 0;padding:8px 0;text-align:center}.adslot small{display:block;font-size:11px;color:var(--mute);margin-bottom:4px}
+</style>
+<footer>
+  <h5>제휴 및 광고 안내</h5>
+  <p>짠소비에는 Google 애드센스 등 제3자 광고가 표시될 수 있으며, 광고 제공업체는 쿠키를 사용해 이용자의 방문 기록에 기반한 광고를 보여줄 수 있습니다. 맞춤 광고는 Google 광고 설정(adssettings.google.com)에서 끌 수 있습니다.</p>
+  <p class="key">이 페이지의 '특가' 상품 링크는 쿠팡 파트너스 및 네이버 쇼핑 커넥트 활동의 일환으로, 링크를 통해 구매가 이루어지면 이에 따른 일정액의 수수료를 제공받습니다. 구매하시는 분께 추가로 부과되는 비용은 없습니다.</p>
+  <p>짠소비는 상품을 직접 판매하지 않는 정보 제공 페이지입니다. 상품의 주문·결제·배송·교환·환불은 각 판매처의 정책과 책임에 따라 이루어집니다.</p>
+  <p>표시된 가격과 할인, 재고는 운영자가 확인한 시점 기준이며 판매처 사정에 따라 예고 없이 바뀔 수 있습니다. 가격 변동 그래프는 운영자가 직접 기록한 시점의 가격으로, 모든 가격 변동을 담고 있지는 않습니다. 최종 가격은 구매 전 판매처에서 꼭 확인해 주세요.</p>
+  <p>카드 발급 이벤트의 신청 링크 중 '광고'로 표시된 링크는 제휴 링크로, 이를 통해 카드가 발급되면 운영자가 일정액의 수수료를 받을 수 있습니다. 발급 혜택은 카드사 조건 충족 시 지급되며, 총 이득은 발급 혜택에서 첫해 연회비를 뺀 단순 계산값입니다.</p>
+  <p>예적금·카드 정보는 정보 정리용이며 특정 금융상품의 가입을 권유하지 않습니다. 가입 전 해당 금융회사의 상품설명서와 약관을 확인하세요. 청년·정부정책은 각 기관의 공식 공고가 우선합니다.</p>
+  <p>짠소비 · 제보와 문의는 인스타그램 DM으로 받아요.</p>
+</footer>
+</div>
+
+<script>
+{
+const SVG=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
+const CATS=[
+ {id:'deals',name:'특가',short:'오늘의 최저가 상품',col:'#f04452',bg:'var(--red2)',ic:SVG('<path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/>')},
+ {id:'savings',name:'예적금 특판',short:'기간 한정 고금리',col:'#3182f6',bg:'var(--blue2)',ic:SVG('<path d="M4 10h16v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM3 10l9-6 9 6"/><path d="M12 14v3"/>')},
+ {id:'cards',name:'카드 혜택·정보',short:'발급 이벤트·추천 카드',col:'#8b5cf6',bg:'light-dark(#f1ecff,#2a2240)',ic:SVG('<rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M2.5 10h19M6.5 15h4"/>')},
+ {id:'policy',name:'청년·정부정책',short:'지원금·주거·교통',col:'#16a37f',bg:'light-dark(#e3f7f0,#163329)',ic:SVG('<path d="M12 3l9 4.5H3zM5 10v8M10 10v8M14 10v8M19 10v8M3 21h18"/>')}
+];
+/* 목업용 상품 그림. 실제 운영 시에는 상품 사진(img)을 넣습니다 */
+const ART={
+ tissue:'<svg viewBox="0 0 60 60"><rect width="60" height="60" fill="#eef3fb"/><ellipse cx="30" cy="18" rx="14" ry="5" fill="#fff" stroke="#c9d6ea"/><path d="M16 18v24c0 3 6 5 14 5s14-2 14-5V18" fill="#fff" stroke="#c9d6ea"/><ellipse cx="30" cy="18" rx="4" ry="1.6" fill="#c9d6ea"/></svg>',
+ dish:'<svg viewBox="0 0 60 60"><rect width="60" height="60" fill="#eaf7ef"/><rect x="21" y="9" width="10" height="6" rx="1" fill="#2fa36b"/><path d="M31 11h6" stroke="#2fa36b" stroke-width="2"/><rect x="17" y="15" width="18" height="36" rx="5" fill="#53c28b"/><rect x="21" y="27" width="10" height="12" rx="2" fill="#fff"/></svg>',
+ water:'<svg viewBox="0 0 60 60"><rect width="60" height="60" fill="#e8f3ff"/><rect x="25" y="7" width="10" height="5" rx="1.5" fill="#3182f6"/><path d="M24 12h12l3 7v30a3 3 0 0 1-3 3H24a3 3 0 0 1-3-3V19z" fill="#cfe4ff" stroke="#8fbcf7"/><rect x="21" y="28" width="18" height="9" fill="#3182f6"/></svg>',
+ laundry:'<svg viewBox="0 0 60 60"><rect width="60" height="60" fill="#f1ecff"/><path d="M14 20h26l4 6v22a3 3 0 0 1-3 3H17a3 3 0 0 1-3-3z" fill="#a78bfa"/><rect x="18" y="12" width="14" height="8" rx="2" fill="#7c5ce6"/><circle cx="29" cy="37" r="7" fill="#fff"/></svg>'
+};
+/* 예시 데이터. 가격을 새로 확인할 때마다 h(가격 기록)에 [날짜, 가격]을 한 줄씩 추가합니다.
+   l = 제휴 링크(쿠팡 파트너스·네이버 쇼핑 커넥트에서 만든 https 주소), pt = 제휴처 */
+const ITEMS=[
+ {c:'deals',t:'Apple 2026 애플워치 시리즈 12 (블랙 42mm GPS, S/M 밴드)',s:'쿠팡 · 로켓배송',pt:'쿠팡',img:'data:image/jpeg;base64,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',orig:599000,l:'https://link.coupang.com/a/jrLQLF053A',p:['최근 60일 중 최저가','정가 599,000원에서 13% 할인','로켓배송 · 무료배송','상품평 900개 이상'],e:'',a:'2026-12-13',
+  h:[['2026-12-13',519900]],ref:{avg:589306,min:519900,days:60,src:'폴센트',d:'2026-12-13'}},
+  {c:'deals',t:'두루마리 화장지 3겹 30롤 × 2팩',s:'쿠팡',pt:'쿠팡',art:'tissue',l:'',p:['로켓배송','1인 2세트 한정'],e:'2026-12-17',a:'2026-12-12',
+  h:[['2026-10-15',32900],['2026-10-29',29900],['2026-11-12',33900],['2026-11-26',28900],['2026-12-05',27900],['2026-12-12',21900]]},
+ {c:'deals',t:'주방세제 대용량 1.2L × 3개',s:'네이버 스마트스토어',pt:'네이버',art:'dish',l:'',p:['무료배송','오전 주문 시 당일 출고'],e:'2026-12-20',a:'2026-12-10',
+  h:[['2026-10-20',15900],['2026-11-03',13900],['2026-11-17',15900],['2026-12-01',12900],['2026-12-10',8900]]},
+ {c:'deals',t:'생수 2L × 12병',s:'쿠팡',pt:'쿠팡',art:'water',l:'',p:['앱 전용 쿠폰 적용가','새벽배송 가능'],e:'2026-12-15',a:'2026-12-13',
+  h:[['2026-10-10',9900],['2026-10-24',8900],['2026-11-07',9900],['2026-11-21',7900],['2026-12-06',8900],['2026-12-13',6100]]},
+ {c:'deals',t:'고농축 세탁세제 리필 2L × 4입',s:'네이버 스마트스토어',pt:'네이버',art:'laundry',l:'',p:['2+1 행사 적용가','교차 구매 가능'],e:'2026-12-31',a:'2026-12-08',
+  h:[['2026-10-18',27900],['2026-11-01',25900],['2026-11-15',27900],['2026-11-29',24900],['2026-12-08',18600]]},
+{c:'savings',t:'한아름정기예탁 6개월 특판',s:'신협',until:'선착순 · 마감 시 종료',grade:'',n:'연 4.5%',u:'최고금리',p:['기본 연 3.3% + 우대 최고 연 1.2%p','6개월 만기','1,000만원 이상 ~ 10억원 이하 가입','계좌 개설 한도가 있어 초과 가입 불가','특판 한도가 소진되면 예고 없이 마감','경영실태평가 등급은 1등급(우수)~5등급(위험), 1·2등급이면 안정적인 편','우대금리 조건은 가입 화면에서 꼭 확인'],e:'',a:'2026-12-13'},
+ {c:'savings',t:'12개월 정기적금 특판',s:'○○저축은행',n:'연 6.5%',u:'최고금리',p:['월 최대 30만원','선착순 1만 좌 한정','우대조건 포함 금리'],e:'2026-12-19',a:'2026-12-11'},
+ {c:'savings',t:'6개월 정기예금',s:'△△은행',n:'연 3.8%',u:'기본금리',p:['1천만원 한도','비대면 가입 전용'],e:'2026-12-24',a:'2026-12-09'},
+ {c:'savings',t:'청년 자유적금',s:'□□신협',n:'연 5.0%',u:'최고금리',p:['만 19~34세','조합원 가입 필요'],e:'2027-01-10',a:'2026-12-13'},
+ {c:'cards',g:'카드 정보',t:'통신비·구독 할인 카드',s:'△△카드',n:'월 1.5만원',u:'할인',p:['통신비 자동이체 10%','OTT 구독 5천원 할인','연회비 1만원'],e:'',a:'2026-12-05'},
+ {c:'cards',g:'카드 정보',t:'사회초년생 체크카드',s:'○○카드',n:'0.5%',u:'적립',p:['실적 조건 없음','연회비 없음'],e:'',a:'2026-12-02'},
+{c:'policy',t:'디지털 온누리상품권 10% 특별할인',s:'중소벤처기업부',n:'10%',u:'할인 (평소 7%)',p:['12/10 00:30 ~ 12/31 23:30, 예산 소진 시 조기 종료 (수일 내 종료 예정 공지)','10% 한도 1인 100만원 + 7% 일반 한도 100만원 따로','둘 다 쓰면 200만원어치를 183만원에','디지털온누리 앱에서 충전하면 자동 적용 (신청 불필요)','보유 한도 200만원 · 자동충전 설정 금액 확인'],e:'2026-12-31',a:'2026-12-13',l:'https://www.instagram.com/p/Dg4-x57oAR9/',lt:'짠소비 카드뉴스로 자세히 보기'},
+ {c:'policy',t:'청년 월세 지원',s:'지자체·국토부',n:'월 20만원',u:'최대 12개월',p:['무주택 청년 대상','소득 기준 있음'],e:'2026-12-30',a:'2026-12-06'},
+ {c:'policy',t:'청년 자산형성 통장',s:'중앙정부',n:'기여금',u:'정부 매칭',p:['만 19~34세','개인소득·가구소득 기준'],e:'2027-01-08',a:'2026-12-13'},
+ {c:'policy',t:'대중교통비 환급',s:'국토부',n:'최대 53%',u:'환급',p:['청년 우대 환급률','월 15회 이상 이용'],e:'',a:'2026-12-04'}
+];
+/* 카드 발급 이벤트. 매달 새 줄을 추가합니다.
+   co=카드사, t=credit(신용)/check(체크), spend=써야 하는 금액, by=사용 마감, b=기본 혜택, bmax=추가 조건까지 최대,
+   kind=받는 형태, rule=신규 인정 기준, yrs=제한 기간(년), apply=응모 마감, need=필요 조건, notes=주의사항, card=대표 카드, feeT=연회비 표기, fee=연회비 최저액(국내전용, 모르면 null), l=카드사 공식 홈페이지(https), l2={t,u} 개별 이벤트 링크(선택)
+   '직전 최대'는 같은 카드사의 이전 달 기록 중 가장 큰 혜택으로 자동 계산됩니다.
+   2026-12: 유튜브 '정가거부' 12월 카드 발급 이벤트 영상 자막(12월 13일 확인)을 정리. 공식 페이지 확인 전 값입니다. */
+const CARD_EVENTS=[
+ {m:'2026-12',co:'삼성카드',t:'credit',spend:300000,by:'2027-01-31',b:230000,bmax:260000,kind:'현금',rule:'22년 1월 이후 혜택 받은 적 없으면',yrs:5,apply:'2026-12-31',need:'',notes:['비자 브랜드로 발급하면 이마트 상품권 3만원 추가','혜택 받고 1년 안에 해지하면 환수'],card:'',feeT:'카드별 상이',fee:null,via:'영상 화면 확인 필요',how:'',l:'https://www.samsungcard.com'},
+ {m:'2026-12',co:'현대카드',t:'credit',spend:300000,by:'2027-01-31',b:230000,kind:'현금',rule:'최근 1년 안에 혜택 받은 적 없으면',yrs:1,apply:'2026-12-31',need:'',notes:['캐시백은 2월 중순 지급','혜택 받고 1년 안에 해지하면 환수'],card:'ZERO Edition3(할인형)',feeT:'1.5만원',fee:15000,via:'현대카드 홈페이지',how:'',l:'https://card.hyundaicard.com/현대카드-이벤트-매거진.html'},
+ {m:'2026-12',co:'KB국민카드',t:'credit',spend:250000,by:'2027-01-15',b:230000,kind:'현금',rule:'최근 1년 안에 혜택 받은 적 없으면',yrs:1,apply:'2026-12-31',need:'KB페이로 1만원 이상 결제, 마케팅 동의',notes:['혜택 받고 1년 안에 해지하면 환수'],card:'',feeT:'카드별 상이',fee:null,via:'국민카드 공식 행사페이지',how:'KB Pay 앱 또는 KB국민카드 홈페이지 > 이벤트',l:'https://m.kbcard.com'},
+ {m:'2026-12',co:'롯데카드',t:'credit',spend:300000,by:'2027-01-10',b:230000,bmax:240000,kind:'네이버페이 포인트',rule:'최근 1년 안에 혜택 받은 적 없으면',yrs:1,apply:'2026-12-31',need:'',notes:['리볼빙 신청 시 1만원 추가 있지만 비추천','혜택 받고 1년 안에 해지하면 환수'],card:'디지로카 365',feeT:'2만원',fee:20000,via:'네이버페이',how:'네이버페이 앱 > 혜택 > 카드 혜택에서 롯데카드 이벤트',l:''},
+ {m:'2026-12',co:'신한카드',t:'credit',spend:330000,by:'2027-01-31',b:250000,kind:'현금',rule:'22년 이후 혜택 받은 적 없으면',yrs:5,apply:'2026-12-31',need:'마케팅 동의, 신한 SOL페이 등록',notes:['11월 이벤트에 응모했다면 12월 참여 불가','혜택 받고 1년 안에 해지하면 환수'],card:'',feeT:'1.9만원 (VISA 2.2만원)',fee:19000,via:'카카오페이 · KaPick',how:'카카오페이 앱 > 혜택 > 카드 추천(KaPick)에서 신한카드 이벤트',l:''},
+ {m:'2026-12',co:'BC바로카드',t:'credit',spend:250000,by:'2027-01-31',b:230000,bmax:245000,kind:'현금',rule:'21년 이후 혜택 받은 적 없으면',yrs:5,apply:'2026-12-31',need:'케이뱅크 계좌, 마케팅·카드론 동의',notes:['케이뱅크 이벤트 페이지의 최대 108만원은 해외 결제 등 추가 조건까지 채웠을 때 금액','리볼빙 신청 시 1.5만원 추가 있지만 비추천'],card:'케이뱅크 히든카드',feeT:'2.5만원',fee:25000,via:'케이뱅크(발급) + 페이북(응모)',how:'① 케이뱅크 앱에서 히든카드 발급 ② 페이북 앱 > 이벤트에서 응모',l:'https://m.kbanknow.com/k/YNvwFZ2',lt:'[모바일 전용] 케이뱅크 히든카드 이벤트',app:true},
+ {m:'2026-12',co:'하나카드',t:'credit',spend:350000,by:'2027-01-31',b:200000,bmax:210000,kind:'현금',rule:'24년 이후 혜택 받은 적 없으면',yrs:3,apply:'2026-12-31',need:'간편결제로 할부 결제 조건',notes:['리볼빙 신청 시 1만원 추가 있지만 비추천'],card:'MOVING카드 ALLDAY',feeT:'2만원',fee:20000,via:'카드고릴라',how:'',l:'https://www.card-gorilla.com/event/detail/8'},
+ {m:'2026-12',co:'IBK기업은행',t:'credit',spend:200000,by:'2027-01-31',b:120000,bmax:130000,kind:'현금',rule:'최근 1년 안에 혜택 받은 적 없으면',yrs:1,apply:'2026-12-31',need:'기업은행 결제 계좌, 마케팅 동의',notes:['결제계좌를 IBK로 하면 1만원 추가','혜택 받고 1년 안에 해지하면 환수'],card:'K-패스(국내)',feeT:'2천원',fee:2000,via:'뱅크샐러드',how:'뱅크샐러드 앱 > 카드 > 이벤트에서 IBK기업은행',l:''},
+ {m:'2026-12',co:'NH농협카드',t:'credit',spend:200000,by:'2027-01-31',b:120000,bmax:135000,kind:'현금',rule:'최근 2년 안에 혜택 받은 적 없으면',yrs:2,apply:'2026-12-10',need:'1월 NH페이 이용, 마케팅 동의',notes:['NH페이 1만원 + 마케팅 동의 5천원 추가 포함 최대 13.5만원','자막상 응모 마감이 12월 10일이라 공식 확인 필요'],card:'올바른FLEX · zgm.play 등',feeT:'1만원부터',fee:10000,via:'농협카드 홈페이지',how:'',l:'https://card.nonghyup.com'},
+ {m:'2026-12',co:'KB국민 체크',t:'check',spend:45000,by:'2027-01-10',b:45000,kind:'페이코 포인트',rule:'역대 최고 금액과 같음',yrs:null,apply:'2026-12-31',need:'12월 31일까지 발급',notes:['페이코 포인트는 출금해 현금처럼 쓸 수 있음'],card:'노리2 체크카드(KB Pay) 등',feeT:'없음',fee:0,via:'페이코 앱',how:'페이코 앱 > 혜택 > 체크카드 이벤트',l:''},
+ {m:'2026-12',co:'신한 체크',t:'check',spend:5000,by:'2027-01-10',b:10000,bmax:20000,kind:'페이코 포인트',rule:'신한 체크카드 신규 발급',yrs:null,apply:'2026-12-31',need:'',notes:['발급 1만 + 페이코 이용 5천 + 교통 이용 5천 = 최대 2만'],card:'신한 체크카드',feeT:'없음',fee:0,via:'페이코 앱',how:'페이코 앱 > 혜택 > 체크카드 이벤트',l:''}
+];
+/* 특가 공지(맨 위 고정). 쿠폰·기획전처럼 링크로 바로 보내고 싶은 것.
+   t=제목, s=한 줄 설명, tag=꼬리표, e=마감일(없으면 상시), l=링크(https), ad=제휴 링크면 true. 아래는 예시 */
+// 광고 설정: 본인 도메인으로 옮기고 애드센스 승인 후 on:true, client·slot 값만 채우면 표시돼요
+const ADS={on:false,client:'ca-pub-XXXXXXXXXXXXXXXX',slots:{home:'',list:''}};
+function adSlot(k){if(!ADS.on||!ADS.slots[k])return '';return `<div class="adslot"><small>광고</small><ins class="adsbygoogle" style="display:block" data-ad-client="${ADS.client}" data-ad-slot="${ADS.slots[k]}" data-ad-format="auto" data-full-width-responsive="true"></ins></div>`}
+function adPush(){if(!ADS.on)return;try{if(!window._adl){const sc=document.createElement('script');sc.async=true;sc.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+ADS.client;sc.crossOrigin='anonymous';document.head.appendChild(sc);window._adl=1}document.querySelectorAll('ins.adsbygoogle:not([data-adsbygoogle-status])').forEach(()=>(window.adsbygoogle=window.adsbygoogle||[]).push({}))}catch(e){}}
+const NOTICES=[
+ {t:'네이버플러스 스토어 연말 선착순 쿠폰',s:'매일 00시·10시·18시 오픈 · N+스토어 앱 전용 · 멤버십 상품중복할인',tag:'쿠폰',e:'2026-12-12',l:'https://shopping.naver.com/event/6ae80bb199587a3115b64f94',ad:false,app:true,
+  cp:[{v:'10%',c:'1만원 이상 · 최대 5천원'},{v:'7%',c:'10만원 이상 · 최대 2만원'},{v:'5%',c:'30만원 이상 · 최대 7만원'}]}
+];
+/* 2026년 카드사별 월간 최대 혜택 (사용자 제공 엑셀 '2026 연간 요약'). null = 이벤트 없음 */
+const YEAR={"삼성카드": [240000, 230000, 230000, 210000, 210000, 210000, 150000, 210000, 200000, 240000, 250000, 260000], "현대카드": [200000, 250000, 180000, 230000, 230000, 230000, 250000, 220000, 200000, 210000, 230000, 230000], "KB국민카드": [240000, 240000, 230000, 240000, 230000, 230000, 230000, 230000, 230000, 190000, 220000, 230000], "신한카드": [250000, 240000, 210000, 220000, 240000, 280000, 240000, 230000, 230000, 230000, 220000, 250000], "롯데카드": [210000, 170000, 190000, 190000, 200000, 210000, 220000, null, null, null, 220000, 240000], "우리카드": [230000, 230000, 230000, 220000, 250000, 230000, null, 240000, null, null, null, null], "하나카드": [275000, 300000, 160000, 160000, 70000, 100000, 200000, 200000, 210000, 210000, 210000, 210000], "BC바로카드": [160000, 240000, 280000, 290000, null, null, null, 110000, 210000, 245000, 245000, 245000], "NH농협카드": [160000, 210000, 230000, 220000, 190000, 175000, 215000, 155000, 210000, 195000, 165000, 135000], "IBK기업은행": [100000, 130000, 130000, 150000, 120000, 100000, 100000, 120000, 120000, 140000, 130000, 130000], "KB국민 체크": [45000, 45000, 45000, 45000, 45000, 45000, 45000, 45000, 45000, 45000, 45000, 45000], "신한 체크": [20000, 20000, 20000, 20000, 20000, 20000, 20000, 20000, 20000, 20000, 20000, 20000]};
+const TAXNOTE=`<div class="tax"><b>💡 2금융권(신협·새마을금고·농협·수협) 절세 팁</b><p>조합원이면 <em>1인 3,000만원까지</em> 예탁금 이자에 이자소득세(14%)가 면제되고 농어촌특별세 1.4%만 내요. 일반 은행(15.4%)보다 세금이 훨씬 적어요.</p><ul><li>총급여 7,000만원 이하: 계속 비과세 (2028년 가입분까지)</li><li>총급여 7,000만원 초과: 2026년 가입분 5%, 2027년 가입분부터 9% 분리과세</li><li>신협은 한 곳에 조합원 가입하면 전국 신협 합산 3,000만원까지 적용</li><li>최근 3년 중 금융소득 종합과세 대상이었던 적이 있으면 제외</li></ul><small>가입 전 출자금(조합원 가입)이 필요한지 해당 조합에 확인하세요.</small></div>`;
+const $=s=>document.querySelector(s);
+const esc=v=>String(v).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const won=n=>n.toLocaleString('ko-KR')+'원';
+const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const md=s=>{const d=pd(s);return`${d.getMonth()+1}.${d.getDate()}`};
+const now=new Date(),today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+const days=s=>Math.round((pd(s)-today)/864e5);
+const isOpen=it=>!it.e||days(it.e)>=0;
+const isNew=it=>days(it.a)>=-3;
+const dd=it=>{if(!it.e)return it.until?`<span class="soon">${esc(it.until)}</span>`:'<span>상시</span>';const d=days(it.e);if(d<0)return'<span>종료</span>';if(d===0)return'<span class="soon">오늘 마감</span>';return`<span class="${d<=3?'soon':''}">D-${d}</span>`};
+const hdHome=$('#hd').innerHTML;
+const cur=it=>it.h[it.h.length-1][1], prev=it=>it.h.length>1?it.h[it.h.length-2][1]:null;
+
+const ld=pd(ITEMS.map(i=>i.a).sort().pop());$('#upd').textContent=`${ld.getMonth()+1}월 ${ld.getDate()}일`;
+
+const MONTHS=[...new Set(CARD_EVENTS.map(x=>x.m))].sort().reverse();let selM=MONTHS[0];
+const mLabel=m=>{const[y,mm]=m.split('-');return`${y.slice(2)}년 ${+mm}월`};
+const COLS=['#3182f6','#f04452','#8b5cf6','#16a37f','#f59e0b','#0ea5e9','#64748b'];
+const BRAND={'삼성':'#1428a0','현대':'#111','KB':'#f2a900','롯데':'#e60012','신한':'#0046ff','BC':'#f03c3c','하나':'#00857a','IBK':'#0055a5','NH':'#00a650'};
+const coCol=s=>{for(const k in BRAND)if(s.startsWith(k))return BRAND[k];let h=0;for(const ch of s)h=(h*31+ch.charCodeAt(0))>>>0;return COLS[h%COLS.length]};
+let sortBy='eff';
+const ALLCR=Object.entries(YEAR).filter(([k])=>!/체크/.test(k)).flatMap(([,v])=>v).filter(v=>v!=null);
+const evDecor=x=>{const mi=+x.m.slice(5)-1,cv=Math.max(x.b,x.bmax||0),ys=YEAR[x.co];let pmax=null,rank=null,cnt=0,best=null,bestM=null,pct=null;
+ if(ys){const prev=ys.slice(0,mi).filter(v=>v!=null);pmax=prev.length?Math.max(...prev):null;const all=ys.filter(v=>v!=null);cnt=all.length;rank=1+all.filter(v=>v>cv).length;best=Math.max(...all);bestM=ys.indexOf(best)+1}
+ else{const pm=CARD_EVENTS.filter(y=>y.co===x.co&&y.m<x.m).map(y=>y.b);pmax=pm.length?Math.max(...pm):null}
+ if(x.t==='credit'&&ALLCR.length)pct=Math.max(1,Math.round(100*ALLCR.filter(v=>v>cv).length/ALLCR.length)||1);
+ return{...x,cv,eff:Math.round(x.b/x.spend*100),pmax,rank,cnt,best,bestM,ys,pct}};
+const man=n=>n%10000===0?(n/10000)+'만원':won(n);
+function yearBlock(x){if(!x.ys)return '';const mx=Math.max(...x.ys.filter(v=>v!=null)),mi=+x.m.slice(5)-1;
+ const bars=x.ys.map((v,i)=>`<button type="button" class="yb${i===mi?' on sel':''}" data-l="${i+1}월 · ${v==null?'이벤트 없음':esc(won(v))}" aria-label="${i+1}월 ${v==null?'이벤트 없음':esc(won(v))}"><i style="height:${v==null?0:Math.max(6,Math.round(v/mx*100))}%"></i><span>${i+1}</span></button>`).join('');
+ const msg=new Set(x.ys.filter(v=>v!=null)).size===1?'올해 내내 같은 금액이에요':x.rank===1?'올해 이 카드사 이벤트 중 가장 높아요':x.rank<=3?`올해 ${x.cnt}번 중 ${x.rank}위, 높은 편이에요`:x.rank>x.cnt/2?`올해 평균보다 낮은 편이에요`:`올해 ${x.cnt}번 중 ${x.rank}위`;
+ return `<div class="yr-box"><div class="yr-h"><b>2026년 월별 최대 혜택</b><small>${esc(msg)}</small></div><div class="yv">${mi+1}월 · ${x.ys[mi]==null?'이벤트 없음':esc(won(x.ys[mi]))}</div><div class="ybars">${bars}</div><p class="yr-f">연중 최고 ${esc(won(x.best))} (${x.bestM}월)${x.pct?` · 올해 전체 카드 이벤트 중 상위 ${x.pct}%`:''}</p></div>`}
+function evCard(x,k){
+ const flat=x.ys&&new Set(x.ys.filter(v=>v!=null)).size===1,best=!flat&&x.rank===1&&x.cnt>1,diff=x.pmax!==null?x.cv-x.pmax:0,ap=x.apply?days(x.apply):null,closed=ap!==null&&ap<0;
+ const href=linkOk(x.l)?esc(x.l):'#cards';
+ const tags=`<span class="tg k-${esc(x.kind==='현금'||x.kind==='캐시백'?'cash':x.kind==='청구할인'?'bill':'pt')}">${esc(x.kind)}</span>${x.yrs?`<span class="tg">${x.yrs}년 제한</span>`:''}${x.fee!==null&&x.fee!==undefined?`<span class="tg">연회비 ${x.fee?esc(x.fee>=10000?(x.fee/10000)+'만원':(x.fee/1000)+'천원'):'없음'}</span>`:''}${flat?'':best?'<span class="tg hot">올해 최고</span>':x.rank?`<span class="tg yr">올해 ${x.cnt}번 중 ${x.rank}위</span>`:''}`;
+ const dl=x.apply?(closed?'<span>응모 마감</span>':ap===0?'<span class="soon">오늘 응모 마감</span>':`<span class="${ap<=3?'soon':''}">응모 D-${ap}</span>`):'';
+ return `<div class="ev${closed?' closed':''}"><button class="ev-h" aria-expanded="false"><span class="co" style="background:${coCol(x.co)}">${esc(x.co.slice(0,1))}</span><span class="ev-n"><b>${k===0&&!closed?'<span class="rk">추천</span> ':''}${esc(x.co)}${x.card?` <small class="cn">${esc(x.card)}</small>`:''}</b><span class="tgs">${tags}</span></span><span class="gain"><b>${esc(man(x.b))}</b><small>${esc(man(x.spend))} 쓰면</small></span>${chev}</button>
+ <div class="eff"><span class="bar"><i style="width:${Math.min(100,x.eff)}%"></i></span><span>효율 <b>${x.eff}%</b></span>${dl}</div>
+ <div class="ev-b">${yearBlock(x)}<dl class="kv"><div><dt>받는 혜택</dt><dd>${esc(won(x.b))}${x.bmax?` <small>최대 ${esc(won(x.bmax))}</small>`:''}</dd></div><div><dt>써야 하는 금액</dt><dd>${esc(won(x.spend))} · ${esc(md(x.by))}까지</dd></div><div><dt>응모 마감</dt><dd>${x.apply?esc(md(x.apply)):'공식 확인'}</dd></div><div><dt>받는 형태</dt><dd>${esc(x.kind)}</dd></div><div><dt>신규 기준</dt><dd>${esc(x.rule)}</dd></div>${x.via?`<div><dt>신청 경로</dt><dd>${esc(x.via)}</dd></div>`:''}${x.card?`<div><dt>대상 카드</dt><dd>${esc(x.card)}</dd></div>`:''}<div><dt>연회비</dt><dd>${esc(x.feeT||'카드별 상이')}</dd></div>${x.fee?`<div><dt>연회비 빼면</dt><dd style="color:var(--blue)">${esc(won(x.b-x.fee))}</dd></div>`:''}${x.need?`<div><dt>필요 조건</dt><dd>${esc(x.need)}</dd></div>`:''}<div><dt>지난달까지 최고</dt><dd>${x.pmax!==null?esc(won(x.pmax))+(diff?` <small class="${diff>0?'up':'down'}">${diff>0?'▲':'▼'}${esc(won(Math.abs(diff)))}</small>`:''):'첫 기록'}</dd></div></dl>${x.notes.length?`<ul class="nt">${x.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>`:''}${x.how?`<p class="how"><b>찾아가는 법</b>${esc(x.how)}</p>`:''}${x.app?'<p class="lk">📱 모바일 전용 링크예요. 휴대폰에서 눌러야 케이뱅크 앱으로 열리고, PC에서는 열리지 않아요.</p>':''}${linkOk(x.l)?`<a class="cta" href="${esc(x.l)}" rel="noopener">${esc(x.lt||(x.via&&!/확인/.test(x.via)?x.via:x.co+' 공식 홈페이지'))} 바로가기 <span aria-hidden="true">↗</span></a>`:''}</div></div>`;
+}
+function evList(){
+ const all=CARD_EVENTS.filter(x=>x.m===selM).map(evDecor);
+ const srt=(a,b)=>{const ca=a.apply&&days(a.apply)<0,cb=b.apply&&days(b.apply)<0;return (ca-cb)||(sortBy==='eff'?b.eff-a.eff||b.b-a.b:b.b-a.b||b.eff-a.eff)};
+ const cr=all.filter(x=>x.t==='credit').sort(srt),ck=all.filter(x=>x.t==='check').sort(srt);
+ if(!all.length)return '<div class="empty">이 달의 발급 이벤트가 없어요</div>';
+ return `<div class="lbl">신용카드 ${cr.length}</div>${cr.map(evCard).join('')}${ck.length?`<div class="lbl">체크카드 ${ck.length}</div>${ck.map(evCard).join('')}`:''}`;
+}
+function cardsView(){
+ const l=CARD_EVENTS.filter(x=>x.m===selM&&x.t==='credit').map(evDecor);
+ const top=l.slice().sort((a,b)=>b.b-a.b)[0],eff=l.slice().sort((a,b)=>b.eff-a.eff)[0];
+ const hl=top?`<div class="hl"><div><small>가장 많이 주는 곳</small><b>${esc(top.co)}</b><span>${esc(man(top.b))}</span></div><div><small>가장 효율 좋은 곳</small><b>${esc(eff.co)}</b><span>${esc(man(eff.spend))} 쓰고 ${esc(man(eff.b))}</span></div></div>`:'';
+ return secWrap('카드 발급 이벤트',evSum(),`${hl}<div class="mon" role="group" aria-label="월 선택">${MONTHS.map(m=>`<button data-m="${esc(m)}" aria-pressed="${m===selM}">${esc(mLabel(m))}</button>`).join('')}</div><div class="srt" role="group" aria-label="정렬"><button data-s="eff" aria-pressed="${sortBy==='eff'}">효율 높은 순</button><button data-s="amt" aria-pressed="${sortBy==='amt'}">혜택 큰 순</button></div><p class="ev-sub">효율 = 받는 혜택 ÷ 써야 하는 금액 · 응모는 필수예요</p><div id="evl">${evList()}</div><p class="src">자료: 유튜브 '정가거부' 카드 발급 이벤트 영상(화면·자막)을 정리. 올해 순위·월별 그래프는 2026년 1~12월 카드사별 최대 혜택 기준. 같은 카드사라도 신청 경로마다 금액이 달라서, 영상과 같은 경로로 신청해야 같은 혜택을 받아요. 신청 전 해당 페이지에서 조건을 꼭 확인하세요.</p>`,'ev');
+}
+function evSum(){const l=CARD_EVENTS.filter(x=>x.m===selM);if(!l.length)return mLabel(selM)+' · 이벤트 없음';return `${mLabel(selM)} · ${l.length}개 · 최대 ${man(Math.max(...l.map(x=>x.b)))}`}
+function noticeList(){const l=NOTICES.filter(n=>!n.e||days(n.e)>=-3);if(!l.length)return '';
+ return `<div class="ntc"><div class="ntc-h">📌 공지</div>${l.map(n=>{const ok=linkOk(n.l),end=n.e&&days(n.e)<0;const d=!n.e?'상시':end?'종료':days(n.e)===0?'오늘 마감':'D-'+days(n.e);
+ const cps=n.cp?`<div class="cps">${n.cp.map(c=>`<div class="cp"><b>${esc(c.v)}</b><small>${esc(c.c)}</small></div>`).join('')}</div>`:'';
+ return `<div class="ntc-b"><div class="ntc-i"><span class="ntc-tag">${esc(n.tag)}</span><span class="tx"><b>${esc(n.t)}${n.ad?' <em class="adt">광고</em>':''}</b><small>${esc(n.s)} · <span class="${end?'':'soon'}">${esc(d)}${n.e?' ('+esc(md(n.e))+'까지)':''}</span></small></span></div>${cps}${end?'<p class="lk">이번 쿠폰은 종료됐어요. 이벤트 페이지는 계속 들어가 볼 수 있어요</p>':''}${ok?`<a class="cta" href="${esc(n.l)}" rel="noopener${n.ad?' sponsored':''}">${end?'이벤트 페이지 보기':'쿠폰 받으러 가기'} ›</a>${n.app?'<p class="lk">앱 전용 쿠폰이라 휴대폰에서 받아야 해요</p>':''}`:''}</div>`}).join('')}</div>`}
+function secWrap(title,sum,body,key){return `<div class="grp sec" data-k="${esc(key)}"><button class="sec-h" aria-expanded="false"><span class="tx"><b>${esc(title)}</b><small>${esc(sum)}</small></span>${chev}</button><div class="sec-b">${body}</div></div>`}
+
+$('#tiles').insertAdjacentHTML('afterend','<div id="adhome"></div>');$('#tiles').innerHTML=CATS.map(c=>{const its=ITEMS.filter(i=>i.c===c.id&&isOpen(i)).concat(c.id==='cards'?CARD_EVENTS.filter(x=>x.m===MONTHS[0]):[]),nw=its.filter(i=>i.a&&isNew(i)).length;
+ return `<a class="tile" href="#${c.id}"><span class="ic" style="background:${c.bg};color:${c.col}">${c.ic}</span><div><h3>${esc(c.name)}</h3><p>${esc(c.short)}</p></div><span class="n">${nw?`새 소식 ${nw}개`:`${its.length}개 진행 중`}</span></a>`}).join('');
+
+const chev='<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>';
+const thumb=it=>`<span class="th">${it.img&&/^(data:image\/|https:\/\/)/.test(it.img)?`<img src="${esc(it.img)}" alt="" loading="lazy">`:(ART[it.art]||'')}</span>`;
+const linkOk=u=>/^https:\/\//.test(u||'');
+
+function priceBlock(it,i){
+ const vals=it.h.map(x=>x[1]),lo=Math.min(...vals),avg=Math.round(vals.reduce((a,b)=>a+b,0)/vals.length/10)*10,c=cur(it);
+ const rows=it.h.slice().reverse().map(([d,p])=>`<tr><td>${esc(md(d))}</td><td>${esc(won(p))}</td></tr>`).join('');
+ if(it.ref&&it.h.length<2){const r=it.ref,c=cur(it),top=Math.max(r.avg,it.orig||0,c),pc=v=>Math.round((v-r.min)/((top-r.min)||1)*100);
+  return `<div class="ph"><div class="ph-top">최근 ${r.days}일 가격<span>${esc(md(r.d))} 기준</span></div><div class="rg"><div class="rg-bar"><i class="rg-avg" style="left:${pc(r.avg)}%"></i><i class="rg-now" style="left:${pc(c)}%"></i>${it.orig?`<i class="rg-org" style="left:${pc(it.orig)}%"></i>`:''}</div><div class="rg-lg"><span><b class="d now"></b>지금 ${esc(won(c))}</span><span><b class="d avg"></b>평균 ${esc(won(r.avg))}</span>${it.orig?`<span><b class="d org"></b>정가 ${esc(won(it.orig))}</span>`:''}</div></div><div class="stats"><div>현재가<b>${esc(won(c))}</b></div><div class="lo">${r.days}일 최저가<b>${esc(won(r.min))}</b></div><div>${r.days}일 평균가<b>${esc(won(r.avg))}</b></div></div><p class="refp">${c<=r.min?'<b class="soon">지금이 최근 '+r.days+'일 중 최저가예요.</b> ':''}평균보다 ${esc(won(r.avg-c))} 싸요.<br><small>다음 가격부터 날짜별 그래프로 보여드려요.</small></p></div>`}
+ return `<div class="ph"><div class="ph-top">가격 변동<span>${esc(md(it.h[0][0]))} ~ ${esc(md(it.h[it.h.length-1][0]))} · ${vals.length}회 기록</span></div><svg id="ch${i}" role="img" aria-label="가격 변동 그래프"></svg><div class="stats"><div>현재가<b>${esc(won(c))}</b></div><div class="lo">기록 최저가<b>${esc(won(lo))}</b></div><div>평균가<b>${esc(won(avg))}</b></div></div>${it.ref?`<p class="refp">최근 ${it.ref.days}일 평균가 <b>${esc(won(it.ref.avg))}</b> · 최저가 <b>${esc(won(it.ref.min))}</b>${cur(it)<=it.ref.min?' → <b class="soon">지금이 최저가</b>':''}<br><small>${esc(md(it.ref.d))} 기준</small></p>`:''}<details class="hist"><summary>날짜별 가격표 보기</summary><table>${rows}</table></details></div>`;
+}
+function row(it,i){
+ const deal=it.c==='deals';let v;
+ if(deal){const c=cur(it),p=prev(it)||it.orig||null,r=p?Math.round((p-c)/p*100):0;v=`<span class="v">${p&&p>c?`<span class="dn">↓${r}%</span>`:''}<b>${esc(won(c))}</b>${p?`<s>${esc(won(p))}</s>`:''}</span>`}
+ else v=`<span class="v"><b>${esc(it.n)}</b><small>${esc(it.u)}</small></span>`;
+ const ctaTxt=deal?`${esc(it.pt)}에서 보기 <em>광고</em>`:esc(it.lt||'자세히 보러 가기');
+ const href=linkOk(it.l)?esc(it.l):'#'+it.c;
+ return `<div class="it${isOpen(it)?'':' closed'}" id="it${i}"><button aria-expanded="false" aria-controls="d${i}">${deal?thumb(it):''}<span class="tx"><span class="t">${esc(it.t)}</span><span class="s">${esc(it.s)}${it.grade!==undefined?` <span class="gr${it.grade?'':' gr-x'}">${it.grade?'경영등급 '+esc(it.grade):'경영등급 확인 중'}</span>`:''} · ${dd(it)}${isNew(it)?' <span class="nw">NEW</span>':''}</span></span>${v}${chev}</button><div class="dt" id="d${i}">${deal?priceBlock(it,i):''}<ul>${it.p.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><a class="cta" href="${href}" ${linkOk(it.l)?'rel="noopener sponsored"':'data-nolink'}>${ctaTxt}</a></div></div>`;
+}
+function draw(i){
+ const it=ITEMS[i],svg=document.getElementById('ch'+i);if(!svg)return;
+ const W=svg.clientWidth||300,H=150,pl=8,pr=8,pt=22,pb=22;
+ const vals=it.h.map(x=>x[1]),mx=Math.max(...vals),mn=Math.min(...vals),rg=(mx-mn)||1;
+ const X=k=>pl+(W-pl-pr)*(it.h.length===1?.5:k/(it.h.length-1)),Y=v=>pt+(H-pt-pb)*(1-(v-mn)/rg);
+ const pts=it.h.map((x,k)=>[X(k),Y(x[1])]);
+ const line=pts.map((p,k)=>(k?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)).join('');
+ const area=line+`L${pts[pts.length-1][0]} ${H-pb}L${pts[0][0]} ${H-pb}Z`;
+ const loK=vals.indexOf(mn),last=pts.length-1;
+ const anchor=x=>x<40?'start':x>W-40?'end':'middle';
+ let g=`<defs><linearGradient id="gr${i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3182f6" stop-opacity=".22"/><stop offset="1" stop-color="#3182f6" stop-opacity="0"/></linearGradient></defs>`;
+ g+=`<path d="${area}" fill="url(#gr${i})"/><path d="${line}" fill="none" stroke="#3182f6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>`;
+ g+=pts.map((p,k)=>`<circle cx="${p[0]}" cy="${p[1]}" r="${k===last?5:3}" fill="${k===last?'#3182f6':'var(--card)'}" stroke="#3182f6" stroke-width="2"/>`).join('');
+ g+=`<text x="${pts[last][0]}" y="${pts[last][1]-10}" text-anchor="${anchor(pts[last][0])}" font-size="12" font-weight="700" fill="#3182f6">${esc(won(vals[last]))}</text>`;
+ const mxK=vals.indexOf(mx);if(mxK!==last)g+=`<text x="${pts[mxK][0]}" y="${pts[mxK][1]-10}" text-anchor="${anchor(pts[mxK][0])}" font-size="11" fill="var(--mute)">${esc(won(mx))}</text>`;
+ g+=`<text x="${pl}" y="${H-4}" font-size="11" fill="var(--mute)">${esc(md(it.h[0][0]))}</text><text x="${W-pr}" y="${H-4}" text-anchor="end" font-size="11" fill="var(--mute)">${esc(md(it.h[last][0]))}</text>`;
+ if(loK===last)g+=`<text x="${W/2}" y="${H-4}" text-anchor="middle" font-size="11" font-weight="700" fill="#f04452">기록 중 최저가</text>`;
+ svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=g;
+}
+const sortI=(a,b)=>(isOpen(b)-isOpen(a))||(b.a>a.a?1:-1);
+
+function route(){
+ const id=location.hash.slice(1),c=CATS.find(x=>x.id===id);
+ $('#home').hidden=!!c;$('#cat').hidden=!c;
+ if(!c){$('#hd').innerHTML=hdHome;const ah=$('#adhome');if(ah&&!ah.innerHTML){ah.innerHTML=adSlot('home');adPush()}return}
+ $('#hd').innerHTML=`<a class="back" href="#" aria-label="처음으로">${SVG('<path d="M15 5l-7 7 7 7"/>')}</a><h2>${esc(c.name)}</h2><span style="width:44px"></span>`;
+ $('#chips').innerHTML=CATS.map(x=>`<a href="#${x.id}" aria-current="${x.id===id}">${esc(x.name)}</a>`).join('');
+ const its=ITEMS.map((it,i)=>({it,i})).filter(o=>o.it.c===id).sort((a,b)=>sortI(a.it,b.it));
+ const gs=[...new Set(its.map(o=>o.it.g||''))];
+ const ad=id==='deals'?'<div class="ad"><b>[광고]</b> 이 페이지의 특가 상품 링크는 쿠팡 파트너스 및 네이버 쇼핑 커넥트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>':'';
+ $('#cl').innerHTML=ad+(id==='savings'?TAXNOTE:'')+(id==='deals'?noticeList():'')+(id==='cards'?cardsView():'')+(its.length?gs.map(g=>{const rs=its.filter(o=>(o.it.g||'')===g);const body=rs.map(o=>row(o.it,o.i)).join('');
+  return id==='cards'&&g?secWrap(g,`${rs.length}개 · 실적·연회비 조건 비교`,body,'g-'+g):`<div class="grp">${g?`<h4>${esc(g)}</h4>`:''}${body}</div>`}).map((h,k)=>k===0?h+adSlot('list'):h).join(''):'<div class="grp empty">아직 올라온 혜택이 없어요</div>');adPush();
+ document.querySelector('.chips a[aria-current=true]')?.scrollIntoView({inline:'center',block:'nearest'});
+ window.scrollTo(0,0);
+}
+document.addEventListener('click',e=>{
+ if(e.target.closest('[data-nolink]')){e.preventDefault();return}
+ const mb=e.target.closest('.mon button');if(mb){selM=mb.dataset.m;document.querySelectorAll('.mon button').forEach(x=>x.setAttribute('aria-pressed',String(x===mb)));$('#evl').innerHTML=evList();mb.closest('.sec').querySelector('.sec-h small').textContent=evSum();return}
+ const sr=e.target.closest('.srt button');if(sr){sortBy=sr.dataset.s;document.querySelectorAll('.srt button').forEach(x=>x.setAttribute('aria-pressed',String(x===sr)));$('#evl').innerHTML=evList();return}
+ const sb=e.target.closest('.sec>button');if(sb){const s=sb.parentElement,o=s.hasAttribute('open');s.toggleAttribute('open',!o);sb.setAttribute('aria-expanded',String(!o));return}
+ const yb=e.target.closest('.yb');if(yb){const box=yb.closest('.yr-box');box.querySelectorAll('.yb').forEach(b=>b.classList.toggle('sel',b===yb));box.querySelector('.yv').textContent=yb.dataset.l;return}
+ const eb=e.target.closest('.ev>button');if(eb){const ev=eb.parentElement,o=ev.hasAttribute('open');ev.toggleAttribute('open',!o);eb.setAttribute('aria-expanded',String(!o));return}
+ const b=e.target.closest('.it>button');if(!b)return;
+ const it=b.parentElement,o=it.hasAttribute('open');
+ it.toggleAttribute('open',!o);b.setAttribute('aria-expanded',String(!o));
+ if(!o)draw(+it.id.slice(2));
+});
+let rt;const onRs=()=>{clearTimeout(rt);rt=setTimeout(()=>document.querySelectorAll('.it[open]').forEach(el=>draw(+el.id.slice(2))),120)};
+window.addEventListener('resize',onRs);
+window.addEventListener('hashchange',route);
+route();
+}
+</script>
+</body>
+</html>
