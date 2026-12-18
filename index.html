@@ -94,6 +94,11 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .it>button:active{background:var(--press)}
 .th{flex:none;width:60px;height:60px;border-radius:14px;overflow:hidden;background:var(--bg);display:grid;place-items:center}
 .th img,.th svg{width:100%;height:100%;object-fit:cover;display:block}
+.trb{flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-size:20px;font-weight:800;color:#fff;letter-spacing:-.02em}
+.tr-S{background:linear-gradient(135deg,#ff5a5f,#e0245e)}.tr-A{background:linear-gradient(135deg,#ffa726,#f57c00)}.tr-B{background:linear-gradient(135deg,#3182f6,#1b64da)}.tr-C{background:#8b95a1}
+.tlg{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;padding:12px 20px;font-size:12px;color:var(--mute);border-bottom:1px solid var(--line)}
+.tlg span{display:inline-flex;align-items:center;gap:5px}.tlg i{font-style:normal;display:inline-grid;place-items:center;width:20px;height:20px;border-radius:7px;color:#fff;font-size:12px;font-weight:800}
+.tlg p{flex-basis:100%;margin:2px 0 0;font-size:11px;line-height:1.5}
 .it .tx{flex:1}
 .it .t{font-size:16px;font-weight:600;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .it .s{font-size:13px;color:var(--mute);display:flex;gap:6px;align-items:center;margin-top:2px;flex-wrap:wrap}
@@ -340,6 +345,8 @@ const INST1=['IBK기업은행','KB국민은행','우리은행','신한은행','�
 let instF='',kindF='';
 const kindOf=it=>it.kind||(/파킹/.test(it.t)?'파킹통장':/적금/.test(it.t)?'적금':'예금');
 const bisBand=v=>{v=+v;return v>=14?['안정','a']:v>=11?['보통','b']:v>=8?['주의','c']:['기준 미달','d']};
+const tierOf=v=>{v=parseFloat(v);return v>=12?'S':v>=8?'A':v>=4?'B':'C'};
+const tierLg=()=>`<div class="tlg"><span><i class="tr-S">S</i>12%↑</span><span><i class="tr-A">A</i>8~12%</span><span><i class="tr-B">B</i>4~8%</span><span><i class="tr-C">C</i>4% 미만</span><p>짠소비가 계산한 최대 혜택률 기준 티어예요. 다른 사이트의 등급과 달라요.</p></div>`;
 const ncBand=v=>{v=+v;return v>=8?['안정','a']:v>=4?['보통','b']:v>=2?['주의','c']:['기준 미달','d']};
 function instOf(it){if(it.inst)return it.inst;const n=it.s||'';for(const k of INST1)if(n.includes(k.replace(/IBK|KB/,'')))return k;if(/저축은행/.test(n))return '저축은행';if(/새마을/.test(n))return '새마을금고';if(/농협|우체국/.test(n))return '농협·우체국';if(/신협|수협/.test(n))return '신협·수협';return '기타 금융권'}
 function instBar(){const its=ITEMS.filter(i=>i.c==='savings'),cnt=k=>its.filter(i=>instOf(i)===k).length;
@@ -438,7 +445,7 @@ function row(it,i){
  else v=`<span class="v"><b>${esc(it.n)}</b><small>${esc(it.u)}</small></span>`;
  const ctaTxt=deal?`${esc(it.pt)}에서 보기${it.noAd?'':' <em>광고</em>'}`:esc(it.lt||'자세히 보러 가기');
  const href=linkOk(it.l)?esc(it.l):'#'+it.c;
- return `<div class="it${isOpen(it)?'':' closed'}" id="it${i}"><button aria-expanded="false" aria-controls="d${i}">${deal?thumb(it):''}<span class="tx"><span class="t">${esc(it.t)}</span><span class="s">${esc(it.s)}${it.disc?' <span class="dsc">단종</span>':''}${(it.grade!==undefined||(it.c==='savings'&&INST2.includes(instOf(it))))?` <span class="gr${it.nc&&!it.grade?' nb-'+ncBand(it.nc)[1]:it.bis&&!it.grade?' nb-'+bisBand(it.bis)[1]:(it.grade?'':' gr-x')}">${it.grade?'경영등급 '+esc(it.grade):it.nc?'순자본 '+esc(it.nc)+'% · '+ncBand(it.nc)[0]:it.bis?'BIS '+esc(it.bis)+'% · '+bisBand(it.bis)[0]:'경영등급 확인 중'}</span>`:''} · ${dd(it)}${isNew(it)?' <span class="nw">NEW</span>':''}</span></span>${v}${chev}</button><div class="dt" id="d${i}">${deal?priceBlock(it,i):''}${it.tb?`<table class="cbt"><thead><tr><th>${esc((it.tbh||['구분'])[0])}</th><th>${esc((it.tbh||[,'기본 혜택'])[1])}</th></tr></thead><tbody>${it.tb.map(([a,b])=>`<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</tbody></table>`:''}<ul>${it.p.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${it.poster?`<img class="pst" src="${esc(it.poster)}" alt="${esc(it.t)} 공식 안내 포스터" loading="lazy">`:''}${(it.poster||it.disc||it.tb)&&!linkOk(it.l)?'':`<a class="cta" href="${href}" ${linkOk(it.l)?'target="_blank" rel="noopener sponsored"':'data-nolink'}>${ctaTxt}</a>`}</div></div>`;
+ return `<div class="it${isOpen(it)?'':' closed'}" id="it${i}"><button aria-expanded="false" aria-controls="d${i}">${deal?thumb(it):it.u==='최대 혜택률'?`<span class="trb tr-${tierOf(it.n)}" aria-label="${tierOf(it.n)}티어">${tierOf(it.n)}</span>`:''}<span class="tx"><span class="t">${esc(it.t)}</span><span class="s">${esc(it.s)}${it.disc?' <span class="dsc">단종</span>':''}${(it.grade!==undefined||(it.c==='savings'&&INST2.includes(instOf(it))))?` <span class="gr${it.nc&&!it.grade?' nb-'+ncBand(it.nc)[1]:it.bis&&!it.grade?' nb-'+bisBand(it.bis)[1]:(it.grade?'':' gr-x')}">${it.grade?'경영등급 '+esc(it.grade):it.nc?'순자본 '+esc(it.nc)+'% · '+ncBand(it.nc)[0]:it.bis?'BIS '+esc(it.bis)+'% · '+bisBand(it.bis)[0]:'경영등급 확인 중'}</span>`:''} · ${dd(it)}${isNew(it)?' <span class="nw">NEW</span>':''}</span></span>${v}${chev}</button><div class="dt" id="d${i}">${deal?priceBlock(it,i):''}${it.tb?`<table class="cbt"><thead><tr><th>${esc((it.tbh||['구분'])[0])}</th><th>${esc((it.tbh||[,'기본 혜택'])[1])}</th></tr></thead><tbody>${it.tb.map(([a,b])=>`<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</tbody></table>`:''}<ul>${it.p.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${it.poster?`<img class="pst" src="${esc(it.poster)}" alt="${esc(it.t)} 공식 안내 포스터" loading="lazy">`:''}${(it.poster||it.disc||it.tb)&&!linkOk(it.l)?'':`<a class="cta" href="${href}" ${linkOk(it.l)?'target="_blank" rel="noopener sponsored"':'data-nolink'}>${ctaTxt}</a>`}</div></div>`;
 }
 function draw(i){
  const it=ITEMS[i],svg=document.getElementById('ch'+i);if(!svg)return;
@@ -470,7 +477,7 @@ function route(){
  const its=ITEMS.map((it,i)=>({it,i})).filter(o=>o.it.c===id).sort((a,b)=>sortI(a.it,b.it));
  const gs=[...new Set(its.map(o=>o.it.g||''))];
  const ad=id==='deals'?'<div class="ad"><b>[광고]</b> 이 페이지의 특가 상품 링크는 쿠팡 파트너스 및 네이버 쇼핑 커넥트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>':'';
- $('#cl').innerHTML=ad+(id==='savings'?TAXNOTE+instBar():'')+(id==='deals'?noticeList():'')+(id==='cards'?cardsView():'')+(its.length?gs.map(g=>{const rs=its.filter(o=>(o.it.g||'')===g);const body=rs.map(o=>row(o.it,o.i)).join('');
+ $('#cl').innerHTML=ad+(id==='savings'?TAXNOTE+instBar():'')+(id==='deals'?noticeList():'')+(id==='cards'?cardsView():'')+(its.length?gs.map(g=>{const rs=its.filter(o=>(o.it.g||'')===g);const body=(rs.some(o=>o.it.u==='최대 혜택률')?tierLg():'')+rs.map(o=>row(o.it,o.i)).join('');
   return id==='cards'&&g?secWrap(g,`${rs.length}개 · 실적·연회비 조건 비교`,body,'g-'+g):`<div class="grp">${g?`<h4>${esc(g)}</h4>`:''}${body}</div>`}).map((h,k)=>k===0?h+adSlot('list'):h).join(''):'<div class="grp empty">아직 올라온 혜택이 없어요</div>');adPush();if(id==='savings')applyInst();
  document.querySelector('.chips a[aria-current=true]')?.scrollIntoView({inline:'center',block:'nearest'});
  window.scrollTo(0,0);
